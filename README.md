@@ -80,3 +80,7 @@ python MusicPainter.py
 - **Dr. Don Spickler**: faculty mentor and co-author
 
 Salisbury University.
+
+## License
+
+[MIT](LICENSE)
